@@ -1,0 +1,594 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description"
+    content="GlowUp Girls – Tu guía definitiva de belleza teen. Consejos de maquillaje, cuidado de la piel, productos para el cabello y mascarillas para chicas de 13 a 19 años." />
+  <title>GlowUp Girls ✨ – Belleza Teen</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=Playfair+Display:ital,wght@0,700;1,700&display=swap"
+    rel="stylesheet" />
+  <!-- Bootstrap Icons -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <!-- ========== PARTÍCULAS DECORATIVAS ========== -->
+  <div class="particles" aria-hidden="true">
+    <span></span><span></span><span></span><span></span><span></span>
+    <span></span><span></span><span></span><span></span><span></span>
+  </div>
+
+  <!-- ========== HEADER / NAVBAR ========== -->
+  <header class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#inicio" class="logo" id="logo-link">
+        <i class="bi bi-stars logo-icon"></i>
+        <span class="logo-text">GlowUp<span class="logo-accent">Girls Carraduero</span></span>
+      </a>
+      <nav class="nav-menu" id="nav-menu" role="navigation" aria-label="Menú principal">
+        <ul class="nav-list">
+          <li><a href="#consejos" class="nav-link" id="nav-consejos"><i class="bi bi-lightbulb"></i> Consejos</a></li>
+          <li><a href="#maquillaje" class="nav-link" id="nav-maquillaje"><i class="bi bi-brush"></i> Maquillaje</a></li>
+          <li><a href="#skincare" class="nav-link" id="nav-skincare"><i class="bi bi-droplet-half"></i> Skincare</a>
+          </li>
+          <li><a href="#cabello" class="nav-link" id="nav-cabello"><i class="bi bi-scissors"></i> Cabello</a></li>
+          <li><a href="#mascarillas" class="nav-link" id="nav-mascarillas"><i class="bi bi-emoji-smile"></i>
+              Mascarillas</a></li>
+          <li><a href="#ubicacion" class="nav-link" id="nav-ubicacion"><i class="bi bi-geo-alt-fill"></i> Ubicación</a>
+          </li>
+        </ul>
+      </nav>
+      <button class="hamburger" id="hamburger-btn" aria-label="Abrir menú" aria-expanded="false">
+        <i class="bi bi-list" style="font-size:1.6rem; line-height:1"></i>
+      </button>
+    </div>
+  </header>
+
+  <!-- ========== HERO SECTION ========== -->
+  <section class="hero" id="inicio">
+    <div class="hero-content">
+      <div class="hero-badge"><i class="bi bi-flower1"></i> Para chicas de 13 a 19 años</div>
+      <h1 class="hero-title">Tu Guía de <em>Belleza</em> Teen</h1>
+      <p class="hero-subtitle">Descubre los mejores consejos de maquillaje, skincare, cuidado del cabello y mascarillas
+        faciales diseñados especialmente para ti.</p>
+      <div class="hero-buttons">
+        <a href="#consejos" class="btn btn-primary" id="hero-btn-start"> <i class="bi bi-brush-fill"></i> Empezar
+          Ahora</a>
+        <a href="#maquillaje" class="btn btn-ghost" id="hero-btn-products"> <i class="bi bi-grid-fill"></i> Ver
+          Productos</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat"><span class="stat-num">50+</span><span class="stat-label">Consejos</span></div>
+        <div class="stat-divider"></div>
+        <div class="stat"><span class="stat-num">100%</span><span class="stat-label">Teen Friendly</span></div>
+        <div class="stat-divider"></div>
+        <div class="stat"><span class="stat-num">4</span><span class="stat-label">Categorías</span></div>
+      </div>
+    </div>
+    <div class="hero-image-wrap">
+      <div class="hero-blob"></div>
+      <img src="imagenes/hero_banner.png" alt="Productos de belleza teen" class="hero-img" id="hero-main-img"
+        loading="eager" />
+      <div class="hero-floating-card card-1"><i class="bi bi-heart-fill"></i> Lip Gloss #1</div>
+      <div class="hero-floating-card card-2"><i class="bi bi-stars"></i> Glow Skin</div>
+      <div class="hero-floating-card card-3"><i class="bi bi-flower2"></i> Natural Look</div>
+    </div>
+  </section>
+
+  <!-- ========== CATEGORÍAS RÁPIDAS ========== -->
+  <section class="quick-cats" aria-label="Categorías rápidas">
+    <div class="container">
+      <a href="#consejos" class="cat-card" id="cat-consejos">
+        <i class="bi bi-lightbulb-fill cat-emoji"></i>
+        <div class="cat-name">Consejos Beauty</div>
+      </a>
+      <a href="#maquillaje" class="cat-card" id="cat-maquillaje">
+        <i class="bi bi-brush-fill cat-emoji"></i>
+        <div class="cat-name">Maquillaje</div>
+      </a>
+      <a href="#skincare" class="cat-card" id="cat-skincare">
+        <i class="bi bi-droplet-half cat-emoji"></i>
+        <div class="cat-name">Skincare</div>
+      </a>
+      <a href="#cabello" class="cat-card" id="cat-cabello">
+        <i class="bi bi-scissors cat-emoji"></i>
+        <div class="cat-name">Cabello</div>
+      </a>
+      <a href="#mascarillas" class="cat-card" id="cat-mascarillas">
+        <i class="bi bi-moisture cat-emoji"></i>
+        <div class="cat-name">Mascarillas</div>
+      </a>
+    </div>
+  </section>
+
+  <!-- ========== SECCIÓN CONSEJOS ========== -->
+  <section class="section" id="consejos">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag"><i class="bi bi-lightbulb-fill"></i> Tips &amp; Tricks</span>
+        <h2 class="section-title">Consejos de Belleza Teen</h2>
+        <p class="section-subtitle">Los mejores tips para lucir radiante todos los días</p>
+      </div>
+      <div class="two-col">
+        <div class="section-image-wrap reveal">
+          <img src="imagenes/consejos.png" alt="Chica aplicando maquillaje" class="section-img" id="img-consejos"
+            loading="lazy" />
+          <div class="image-badge"><i class="bi bi-stars"></i> Pro Tips</div>
+        </div>
+        <div class="tips-grid reveal">
+          <div class="tip-card" id="tip-1">
+            <div class="tip-icon"><i class="bi bi-sun-fill"></i></div>
+            <h3>Rutina de Mañana</h3>
+            <p>Limpia tu cara con agua tibia, aplica sérum vitamina C y siempre usa protector solar incluso en días
+              nublados. ¡Tu piel te lo agradecerá!</p>
+          </div>
+          <div class="tip-card" id="tip-2">
+            <div class="tip-icon"><i class="bi bi-moon-stars-fill"></i></div>
+            <h3>Rutina de Noche</h3>
+            <p>Nunca te acuestes con maquillaje. Desmaquíllate, limpia y aplica una crema hidratante ligera. La noche es
+              cuando tu piel se regenera.</p>
+          </div>
+          <div class="tip-card" id="tip-3">
+            <div class="tip-icon"><i class="bi bi-droplet-fill"></i></div>
+            <h3>Hidratación</h3>
+            <p>Bebe al menos 8 vasos de agua al día. La hidratación es el secreto de la piel luminosa y sin
+              imperfecciones.</p>
+          </div>
+          <div class="tip-card" id="tip-4">
+            <div class="tip-icon"><i class="bi bi-apple"></i></div>
+            <h3>Alimentación Saludable</h3>
+            <p>Come frutas, verduras y evita los ultraprocesados. Lo que comes se refleja directamente en tu piel y
+              cabello.</p>
+          </div>
+          <div class="tip-card" id="tip-5">
+            <div class="tip-icon"><i class="bi bi-moon-fill"></i></div>
+            <h3>Duerme Bien</h3>
+            <p>8 horas de sueño son esenciales. Dormir poco causa ojeras, piel apagada y granitos. El sueño es el mejor
+              beauty treatment.</p>
+          </div>
+          <div class="tip-card" id="tip-6">
+            <div class="tip-icon"><i class="bi bi-heart-pulse-fill"></i></div>
+            <h3>Gestiona el Estrés</h3>
+            <p>El estrés causa acné hormonal. Prueba meditación, yoga o simplemente escuchar tu música favorita para
+              relajarte.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== SECCIÓN MAQUILLAJE ========== -->
+  <section class="section section-alt" id="maquillaje">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag"><i class="bi bi-brush-fill"></i> Make Up</span>
+        <h2 class="section-title">Maquillaje Teen</h2>
+        <p class="section-subtitle">Productos y técnicas perfectas para tu edad</p>
+      </div>
+      <div class="two-col reverse">
+        <div class="products-grid reveal">
+          <div class="product-card" id="prod-bb-cream">
+            <div class="product-emoji"><i class="bi bi-droplet-half"></i></div>
+            <h3>BB Cream / CC Cream</h3>
+            <p>Ideal para empezar. Unifica el tono, hidrata y protege sin sentirse pesada. Perfecta para un look natural
+              de día.</p>
+            <div class="product-tags">
+              <span class="tag">Natural</span><span class="tag">Ligero</span><span class="tag">Hidratante</span>
+            </div>
+          </div>
+          <div class="product-card" id="prod-mascara">
+            <div class="product-emoji"><i class="bi bi-eye-fill"></i></div>
+            <h3>Máscara de Pestañas</h3>
+            <p>La máscara de pestañas abre la mirada al instante. Elige fórmulas que no sean waterproof para quitarla
+              fácil sin dañar.</p>
+            <div class="product-tags">
+              <span class="tag">Dramatic</span><span class="tag">Must-have</span>
+            </div>
+          </div>
+          <div class="product-card" id="prod-lipgloss">
+            <div class="product-emoji"><i class="bi bi-heart-fill"></i></div>
+            <h3>Lip Gloss</h3>
+            <p>El lip gloss con un toque de color da un look fresco y juvenil. Elige tonos nude, rosa baby o coral para
+              el día.</p>
+            <div class="product-tags">
+              <span class="tag">Trendy</span><span class="tag">Cute</span>
+            </div>
+          </div>
+          <div class="product-card" id="prod-blush">
+            <div class="product-emoji"><i class="bi bi-flower1"></i></div>
+            <h3>Blush (Colorete)</h3>
+            <p>Un toque de rubor en las mejillas da un aspecto saludable y natural. El blush en crema es más fácil de
+              aplicar para principiantes.</p>
+            <div class="product-tags">
+              <span class="tag">Glow</span><span class="tag">Fácil</span>
+            </div>
+          </div>
+          <div class="product-card" id="prod-eyeliner">
+            <div class="product-emoji"><i class="bi bi-pencil-fill"></i></div>
+            <h3>Eyeliner</h3>
+            <p>Comienza con un lápiz de ojos marrón o negro suave. El delineado cat-eye básico es sencillo de aprender y
+              muy favorecedor.</p>
+            <div class="product-tags">
+              <span class="tag">Bold</span><span class="tag">Clásico</span>
+            </div>
+          </div>
+          <div class="product-card" id="prod-highlighter">
+            <div class="product-emoji"><i class="bi bi-brightness-high-fill"></i></div>
+            <h3>Iluminador</h3>
+            <p>Aplica en el arco de la ceja, punta de nariz y Cupido del labio. Da un glow natural que dura todo el día.
+            </p>
+            <div class="product-tags">
+              <span class="tag">Glow</span><span class="tag">Luminoso</span>
+            </div>
+          </div>
+        </div>
+        <div class="section-image-wrap reveal">
+          <img src="imagenes/maquillaje.png" alt="Productos de maquillaje" class="section-img" id="img-maquillaje"
+            loading="lazy" />
+          <div class="image-badge"><i class="bi bi-brush-fill"></i> Make Up</div>
+        </div>
+      </div>
+
+      <!-- Tutorial rápido -->
+      <div class="tutorial-box reveal" id="tutorial-maquillaje">
+        <h3><i class="bi bi-palette-fill"></i> Tutorial: Look Natural de 5 Minutos</h3>
+        <div class="tutorial-steps">
+          <div class="step" id="step-1"><span class="step-num">1</span>
+            <p>Aplica BB Cream uniformemente con los dedos o una esponja</p>
+          </div>
+          <div class="step" id="step-2"><span class="step-num">2</span>
+            <p>Añade un toque de blush en las mejillas y punta de la nariz</p>
+          </div>
+          <div class="step" id="step-3"><span class="step-num">3</span>
+            <p>Riza las pestañas y aplica máscara de pestañas</p>
+          </div>
+          <div class="step" id="step-4"><span class="step-num">4</span>
+            <p>Completa con lip gloss rosa y un toque de iluminador</p>
+          </div>
+          <div class="step" id="step-5"><span class="step-num">5</span>
+            <p>¡Listo! ¡Radiante y natural en solo 5 minutos! <i class="bi bi-stars"></i></p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== SECCIÓN SKINCARE ========== -->
+  <section class="section" id="skincare">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag"><i class="bi bi-droplet-half"></i> Skin Care</span>
+        <h2 class="section-title">Cuidado de la Piel</h2>
+        <p class="section-subtitle">Una piel sana es la base de todo</p>
+      </div>
+      <div class="two-col">
+        <div class="section-image-wrap reveal">
+          <img src="imagenes/skincare.png" alt="Productos de skincare" class="section-img" id="img-skincare"
+            loading="lazy" />
+          <div class="image-badge"><i class="bi bi-leaf-fill"></i> Clean Skin</div>
+        </div>
+        <div class="skincare-content reveal">
+          <div class="routine-card" id="routine-manana">
+            <div class="routine-header">
+              <span class="routine-icon"><i class="bi bi-sun-fill"></i></span>
+              <h3>Rutina de Mañana</h3>
+            </div>
+            <ol class="routine-list">
+              <li><strong>Limpiador suave</strong> – Gel o espuma, sin alcohol</li>
+              <li><strong>Tónico</strong> – Para equilibrar el pH de tu piel</li>
+              <li><strong>Sérum vitamina C</strong> – Antioxidante y luminosidad</li>
+              <li><strong>Hidratante ligera</strong> – Sin aceites para pieles grasas</li>
+              <li><strong>Protector solar SPF 30+</strong> – ¡Siempre, siempre, siempre!</li>
+            </ol>
+          </div>
+          <div class="routine-card" id="routine-noche">
+            <div class="routine-header">
+              <span class="routine-icon"><i class="bi bi-moon-stars-fill"></i></span>
+              <h3>Rutina de Noche</h3>
+            </div>
+            <ol class="routine-list">
+              <li><strong>Aceite desmaquillante</strong> – Disuelve el maquillaje</li>
+              <li><strong>Limpiador suave</strong> – Doble limpieza efectiva</li>
+              <li><strong>Tónico hidratante</strong> – Con ácido hialurónico</li>
+              <li><strong>Sérum retinol suave</strong> – Para +16 años (bajo consulta)</li>
+              <li><strong>Crema de noche</strong> – Más nutritiva que la de día</li>
+            </ol>
+          </div>
+          <div class="skin-types reveal" id="skin-types">
+            <h3 style="margin-bottom:1rem; color:var(--primary);"><i class="bi bi-question-circle-fill"></i> ¿Cuál es tu
+              tipo de piel?</h3>
+            <div class="type-pills">
+              <button class="type-pill active" id="pill-grasa" onclick="showSkinType('grasa')"><i
+                  class="bi bi-droplet-fill"></i> Grasa</button>
+              <button class="type-pill" id="pill-seca" onclick="showSkinType('seca')"><i
+                  class="bi bi-cloud-drizzle"></i> Seca</button>
+              <button class="type-pill" id="pill-mixta" onclick="showSkinType('mixta')"><i class="bi bi-yin-yang"></i>
+                Mixta</button>
+              <button class="type-pill" id="pill-sensible" onclick="showSkinType('sensible')"><i
+                  class="bi bi-shield-check"></i> Sensible</button>
+            </div>
+            <div class="skin-info" id="skin-info">
+              <p id="skin-text"><i class="bi bi-droplet-fill"></i> <strong>Piel Grasa:</strong> Brilla especialmente en
+                la zona T (frente, nariz, barbilla). Usa productos oil-free y no hidratarte de más. El ácido salicílico
+                es tu mejor amigo para controlar el exceso de sebo.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== SECCIÓN CABELLO ========== -->
+  <section class="section section-alt" id="cabello">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag"><i class="bi bi-scissors"></i> Hair Care</span>
+        <h2 class="section-title">Cuidado del Cabello</h2>
+        <p class="section-subtitle">De raíz a puntas, un cabello brillante y sano</p>
+      </div>
+      <div class="two-col reverse">
+        <div class="hair-cards reveal">
+          <div class="hair-card" id="hair-champus">
+            <div class="hair-card-icon"><i class="bi bi-droplet-half"></i></div>
+            <h3>Champús Recomendados</h3>
+            <ul>
+              <li><i class="bi bi-flower2"></i> <strong>Cabello graso:</strong> Champú purificante con té verde o menta
+              </li>
+              <li><i class="bi bi-star-fill"></i> <strong>Cabello seco:</strong> Champú con argán, jojoba o manteca de
+                karité</li>
+              <li><i class="bi bi-water"></i> <strong>Cabello rizado:</strong> Champú sin sulfatos para definir los
+                rizos</li>
+              <li><i class="bi bi-palette2"></i> <strong>Cabello teñido:</strong> Champú para cabello con color, sin
+                amoniaco</li>
+            </ul>
+          </div>
+          <div class="hair-card" id="hair-acondicionadores">
+            <div class="hair-card-icon"><i class="bi bi-heart-fill"></i></div>
+            <h3>Acondicionadores y Mascarillas</h3>
+            <ul>
+              <li><i class="bi bi-check-circle-fill"></i> Aplica solo en medios y puntas, nunca en la raíz</li>
+              <li><i class="bi bi-check-circle-fill"></i> Mascarilla capilar 1-2 veces por semana</li>
+              <li><i class="bi bi-check-circle-fill"></i> Aceite capilar en puntas para sellar las cutículas</li>
+              <li><i class="bi bi-check-circle-fill"></i> Sérum de cabello para el brillo y el antifrizz</li>
+            </ul>
+          </div>
+          <div class="hair-card" id="hair-tips">
+            <div class="hair-card-icon"><i class="bi bi-lightning-charge-fill"></i></div>
+            <h3>Tips Anti-Daño</h3>
+            <ul>
+              <li><i class="bi bi-shield-fill-check"></i> No uses calor sin spray protector térmico</li>
+              <li><i class="bi bi-shield-fill-check"></i> Protección térmica antes de plancha o rizador</li>
+              <li><i class="bi bi-shield-fill-check"></i> Seca el cabello con una camiseta de algodón, no con toalla
+              </li>
+              <li><i class="bi bi-shield-fill-check"></i> Duerme con una funda de seda o satén para reducir el frizz
+              </li>
+            </ul>
+          </div>
+          <div class="hair-card" id="hair-trends">
+            <div class="hair-card-icon"><i class="bi bi-star-fill"></i></div>
+            <h3>Tendencias 2025</h3>
+            <ul>
+              <li><i class="bi bi-bookmark-heart-fill"></i> Soft girl – Ondas suaves y clips de mariposa</li>
+              <li><i class="bi bi-bookmark-heart-fill"></i> Y2K revival – Moños altos y trenzas de cadena</li>
+              <li><i class="bi bi-bookmark-heart-fill"></i> Clean girl – Bun tirante y look pulido natural</li>
+              <li><i class="bi bi-bookmark-heart-fill"></i> Beachy waves – Ondas de playa efecto natural</li>
+            </ul>
+          </div>
+        </div>
+        <div class="section-image-wrap reveal">
+          <img src="imagenes/cabello.png" alt="Productos para el cabello" class="section-img" id="img-cabello"
+            loading="lazy" />
+          <div class="image-badge"><i class="bi bi-scissors"></i> Hair</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== SECCIÓN MASCARILLAS ========== -->
+  <section class="section" id="mascarillas">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag"><i class="bi bi-moisture"></i> Face Masks</span>
+        <h2 class="section-title">Mascarillas Faciales</h2>
+        <p class="section-subtitle">El ritual de autocuidado que toda teen necesita</p>
+      </div>
+      <div class="two-col">
+        <div class="section-image-wrap reveal">
+          <img src="imagenes/mascarillas.png" alt="Mascarillas faciales" class="section-img" id="img-mascarillas"
+            loading="lazy" />
+          <div class="image-badge"><i class="bi bi-leaf-fill"></i> Glow Up</div>
+        </div>
+        <div class="masks-content reveal">
+          <div class="mask-tabs" id="mask-tabs">
+            <button class="mask-tab active" id="tab-compradas" onclick="showMask('compradas')"><i
+                class="bi bi-bag-heart-fill"></i> Mascarillas de Tienda</button>
+            <button class="mask-tab" id="tab-caseras" onclick="showMask('caseras')"><i
+                class="bi bi-house-heart-fill"></i> Recetas Caseras</button>
+          </div>
+          <div id="mask-compradas" class="mask-panel active">
+            <div class="mask-card" id="mask-arcilla">
+              <h4><i class="bi bi-geo-alt-fill" style="color:#8B4513"></i> Mascarilla de Arcilla (Kaolin/Bentonita)</h4>
+              <p>Ideal para piel grasa y con granitos. Absorbe el exceso de sebo y minimiza los poros. Úsala máximo 1
+                vez a la semana.</p>
+              <div class="product-tags"><span class="tag">Piel grasa</span><span class="tag">Anti-acné</span></div>
+            </div>
+            <div class="mask-card" id="mask-sheet">
+              <h4><i class="bi bi-cloud-fill" style="color:#aaa"></i> Sheet Mask (Mascarilla de Tela)</h4>
+              <p>Saturada en sérum hidratante. Deja actuar 15-20 minutos y ¡no enjuagues! Ideal para tardes de spa con
+                tus amigas.</p>
+              <div class="product-tags"><span class="tag">Hidratante</span><span class="tag">Para todas</span></div>
+            </div>
+            <div class="mask-card" id="mask-peel">
+              <h4><i class="bi bi-circle-fill" style="color:#222"></i> Peel-Off de Carbón</h4>
+              <p>La mascarilla que se despega. Limpia los poros en profundidad y es súper satisfactoria de quitar.
+                ¡Perfecta para las noches del viernes!</p>
+              <div class="product-tags"><span class="tag">Poros</span><span class="tag">Divertida</span></div>
+            </div>
+            <div class="mask-card" id="mask-gel">
+              <h4><i class="bi bi-water" style="color:var(--secondary)"></i> Mascarilla Gel Calmante</h4>
+              <p>Con aloe vera o centella asiática. Calma rojeces e irritaciones. Perfecta después del sol o si tu piel
+                está reactiva.</p>
+              <div class="product-tags"><span class="tag">Piel sensible</span><span class="tag">Calmante</span></div>
+            </div>
+          </div>
+          <div id="mask-caseras" class="mask-panel">
+            <div class="mask-card" id="mask-aguacate">
+              <h4><i class="bi bi-flower2" style="color:green"></i> Mascarilla de Aguacate y Miel</h4>
+              <p><strong>Ingredientes:</strong> ½ aguacate maduro + 1 cucharada de miel. <strong>Cómo:</strong> Mezcla,
+                aplica 15 min y aclara con agua tibia. Superhidratante.</p>
+              <div class="product-tags"><span class="tag">Piel seca</span><span class="tag">Nutritiva</span></div>
+            </div>
+            <div class="mask-card" id="mask-yogur">
+              <h4><i class="bi bi-brightness-high-fill" style="color:gold"></i> Mascarilla de Yogur y Limón</h4>
+              <p><strong>Ingredientes:</strong> 2 cucharadas yogur natural + unas gotas de limón. <strong>Cómo:</strong>
+                Aplica 10 min y aclara. Unifica el tono y refresca.</p>
+              <div class="product-tags"><span class="tag">Luminosidad</span><span class="tag">Piel mixta</span></div>
+            </div>
+            <div class="mask-card" id="mask-avena">
+              <h4><i class="bi bi-basket2-fill" style="color:#c8a96e"></i> Mascarilla de Avena y Leche</h4>
+              <p><strong>Ingredientes:</strong> 3 cucharadas de avena + leche hasta obtener pasta.
+                <strong>Cómo:</strong> Aplica 15 min. Calma y suaviza pieles irritadas o con eccema.
+              </p>
+              <div class="product-tags"><span class="tag">Calmante</span><span class="tag">Natural</span></div>
+            </div>
+            <div class="mask-card" id="mask-fresa">
+              <h4><i class="bi bi-heart-fill" style="color:var(--primary)"></i> Mascarilla de Fresas y Azúcar</h4>
+              <p><strong>Ingredientes:</strong> 3 fresas + 1 cucharada de azúcar. <strong>Cómo:</strong> Aplica como
+                exfoliante suave 5 min. ¡Huele delicioso y deja la piel radiante!</p>
+              <div class="product-tags"><span class="tag">Exfoliante</span><span class="tag">Antioxidante</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== MAPA UBICACIÓN ========== -->
+  <section class="section section-alt" id="ubicacion">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag"><i class="bi bi-geo-alt-fill"></i> Dónde Estamos</span>
+        <h2 class="section-title">Tudela de Duero, Valladolid</h2>
+        <p class="section-subtitle">Nuestra comunidad nació aquí, en el corazón de Castilla y León</p>
+      </div>
+      <div class="map-wrapper reveal">
+        <div class="map-info-bar">
+          <div class="map-info-item">
+            <i class="bi bi-geo-alt-fill"></i>
+            <span><strong>Tudela de Duero</strong> · Valladolid, España</span>
+          </div>
+          <div class="map-info-item">
+            <i class="bi bi-globe2"></i>
+            <span>Castilla y León · 47320</span>
+          </div>
+          <a href="https://www.google.com/maps/place/Tudela+de+Duero,+Valladolid" target="_blank" rel="noopener"
+            class="btn btn-primary map-btn" id="map-directions-btn">
+            <i class="bi bi-signpost-2-fill"></i> Cómo llegar
+          </a>
+        </div>
+        <div class="map-frame-wrap">
+          <iframe id="google-map" title="Mapa de Tudela de Duero, Valladolid"
+            src="https://maps.google.com/maps?q=Tudela+de+Duero,+Valladolid,+España&t=&z=14&ie=UTF8&iwloc=&output=embed"
+            width="100%" height="420" style="border:0" allowfullscreen="" loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade">
+          </iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== NEWSLETTER / CTA ========== -->
+  <section class="newsletter-section" id="newsletter">
+    <div class="container">
+      <div class="newsletter-box">
+        <div class="newsletter-content">
+          <i class="bi bi-envelope-heart-fill newsletter-icon"></i>
+          <h2>¿Quieres más tips de belleza?</h2>
+          <p>Suscríbete y recibe cada semana los mejores consejos, tendencias y tutoriales exclusivos para ti.</p>
+          <form class="newsletter-form" id="newsletter-form" onsubmit="handleSubscribe(event)">
+            <input type="email" id="newsletter-email" placeholder="Tu email aquí..." class="newsletter-input" required
+              aria-label="Correo electrónico" />
+            <button type="submit" class="btn btn-primary" id="newsletter-btn"><i class="bi bi-send-fill"></i>
+              Suscribirme</button>
+          </form>
+          <p class="newsletter-note"><i class="bi bi-shield-check"></i> Sin spam, prometido. Puedes darte de baja cuando
+            quieras.</p>
+        </div>
+        <div class="newsletter-deco" aria-hidden="true">
+          <i class="bi bi-brush-fill"></i>
+          <i class="bi bi-flower1"></i>
+          <i class="bi bi-stars"></i>
+          <i class="bi bi-heart-fill"></i>
+          <i class="bi bi-flower2"></i>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="logo">
+            <i class="bi bi-stars logo-icon"></i>
+            <span class="logo-text">GlowUp<span class="logo-accent">Girls</span></span>
+          </div>
+          <p>Tu compañera de belleza teen. Consejos honestos y accesibles para chicas de 13 a 19 años.</p>
+        </div>
+        <div class="footer-links">
+          <h4>Secciones</h4>
+          <ul>
+            <li><a href="#consejos" id="footer-consejos"><i class="bi bi-lightbulb-fill"></i> Consejos Beauty</a></li>
+            <li><a href="#maquillaje" id="footer-maquillaje"><i class="bi bi-brush-fill"></i> Maquillaje</a></li>
+            <li><a href="#skincare" id="footer-skincare"><i class="bi bi-droplet-half"></i> Skincare</a></li>
+            <li><a href="#cabello" id="footer-cabello"><i class="bi bi-scissors"></i> Cabello</a></li>
+            <li><a href="#mascarillas" id="footer-mascarillas"><i class="bi bi-moisture"></i> Mascarillas</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <h4>Recursos</h4>
+          <ul>
+            <li><a href="#" id="footer-about"><i class="bi bi-people-fill"></i> Sobre Nosotras</a></li>
+            <li><a href="#" id="footer-privacy"><i class="bi bi-lock-fill"></i> Privacidad</a></li>
+            <li><a href="#" id="footer-contact"><i class="bi bi-chat-heart-fill"></i> Contacto</a></li>
+            <li><a href="#newsletter" id="footer-newsletter"><i class="bi bi-envelope-heart-fill"></i> Newsletter</a>
+            </li>
+          </ul>
+        </div>
+        <div class="footer-social">
+          <h4>Síguenos</h4>
+          <div class="social-links">
+            <a href="#" class="social-btn" id="social-instagram" aria-label="Instagram"><i
+                class="bi bi-instagram"></i></a>
+            <a href="https://www.tiktok.com/@alfonsorubio007" target="_blank" rel="noopener" class="social-btn" id="social-tiktok" aria-label="TikTok"><i class="bi bi-tiktok"></i></a>
+            <a href="#" class="social-btn" id="social-youtube" aria-label="YouTube"> <i class="bi bi-youtube"></i></a>
+            <a href="#" class="social-btn" id="social-pinterest" aria-label="Pinterest"><i
+                class="bi bi-pinterest"></i></a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p class="footer-dedication"><i class="bi bi-heart-fill"></i> Esta página está dedicada a mi sobrina más bella <i class="bi bi-heart-fill"></i></p>
+        <p>© 2025 GlowUp Girls · Hecho con <i class="bi bi-heart-fill" style="color:var(--primary)"></i> para chicas increíbles</p>
+        <p class="footer-disclaimer"><i class="bi bi-info-circle"></i> Los consejos de esta web son orientativos. Consulta a un dermatólogo si tienes problemas de piel.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to top -->
+  <button class="back-top" id="back-top-btn" onclick="scrollToTop()" aria-label="Volver arriba">
+    <i class="bi bi-arrow-up-short"></i>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
